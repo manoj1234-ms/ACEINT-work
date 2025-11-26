@@ -7,7 +7,7 @@ export default function Companies() {
   const companies = allCompanies.slice(0, 4);
 
   return (
-    <div className="min-h-screen bg-[#F4F8FF] pt-28 pb-20">
+    <div className="bg-[#F4F8FF] pt-8 pb-8">
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex items-center justify-between mb-6">
           <div>

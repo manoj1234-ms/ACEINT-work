@@ -88,7 +88,7 @@ export default function Experiences() {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-6 py-16 bg-[#F4F8FF] min-h-screen">
+    <div className="max-w-7xl mx-auto px-6 py-6 bg-[#F4F8FF] min-h-screen">
       {/* Header */}
       <div className="flex justify-between items-center mb-6">
         <div>

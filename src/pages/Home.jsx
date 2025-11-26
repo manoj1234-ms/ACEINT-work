@@ -81,10 +81,10 @@ export default function Home({ onOpenSubmitModal }) {
   };
 
   return (
-    <div className="w-full min-h-screen bg-[#F4F8FF] py-24">
+    <div className="w-full min-h-screen bg-[#F4F8FF] py-12">
       <div className="max-w-7xl mx-auto px-6">
         {/* Hero Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-2">
           <div>
             <h1 className="text-3xl md:text-4xl font-bold text-slate-800 leading-tight">
               Share Your Interview Experience
@@ -110,7 +110,7 @@ export default function Home({ onOpenSubmitModal }) {
             </div>
           </div>
 
-          <div className="flex justify-center">
+          <div className="flex justify-center mt-4">
             <img
               src="https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg"
               alt="Students discussing"
@@ -120,12 +120,12 @@ export default function Home({ onOpenSubmitModal }) {
         </div>
 
         {/* Companies Section */}
-        <div className="mt-2 ">
+        <div>
           <Companies />
         </div>
 
         {/* Latest Experiences Section */}
-        <div className="mt-2">
+        <div className=" mt-1">
           <div className="flex justify-between items-center mb-6">
             <h2 className="text-2xl font-bold text-slate-800">
               Interview Experiences
